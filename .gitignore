@@ -9,9 +9,6 @@ __pycache__/
 *.pyc
 *.pyo
 
-# Logs (optional — remove next line if you WANT to push logs)
-logs/
-
 # VS Code
 .vscode/
 
